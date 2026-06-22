@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Flask App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🚀 Flask Berhasil!</h1>
+    <p>Aplikasi pertama saya di Render.</p>
+
+    <button onclick="showMessage()">Klik Saya</button>
+
+    <p id="hasil"></p>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("hasil").innerHTML =
+        "Halo dari Flask + HTML + JavaScript!";
+}
+</script>
+
+</body>
+</html>
